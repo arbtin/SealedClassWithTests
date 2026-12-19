@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.arbtin.example.sealedclasswithtests.vehicle.VehicleServiceTest" tests="3" skipped="0" failures="2" errors="0" timestamp="2026-12-19T02:03:35.731Z" hostname="RGCASWF98267" time="0.253">
+  <properties/>
+  <testcase name="shouldSaveNewVehicle()" classname="com.arbtin.example.sealedclasswithtests.vehicle.VehicleServiceTest" time="0.237"/>
+  <testcase name="shouldGetVehicleById()" classname="com.arbtin.example.sealedclasswithtests.vehicle.VehicleServiceTest" time="0.006">
+    <failure message="org.opentest4j.AssertionFailedError: &#10;expected: com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@40a72ecd&#10; but was: Success[data=com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@40a72ecd]" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
+expected: com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@40a72ecd
+ but was: Success[data=com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@40a72ecd]
+	at com.arbtin.example.sealedclasswithtests.vehicle.VehicleServiceTest.shouldGetVehicleById(VehicleServiceTest.java:67)
+</failure>
+  </testcase>
+  <testcase name="shouldGetAllVehicles()" classname="com.arbtin.example.sealedclasswithtests.vehicle.VehicleServiceTest" time="0.002">
+    <failure message="org.opentest4j.AssertionFailedError: &#10;expected: &#10;  [com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@1d6d1d42,&#10;      com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@27329d2a]&#10; but was: &#10;  Success[data=[com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@1d6d1d42, com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@27329d2a]]" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
+expected: 
+  [com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@1d6d1d42,
+      com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@27329d2a]
+ but was: 
+  Success[data=[com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@1d6d1d42, com.arbtin.example.sealedclasswithtests.vehicle.Vehicle@27329d2a]]
+	at com.arbtin.example.sealedclasswithtests.vehicle.VehicleServiceTest.shouldGetAllVehicles(VehicleServiceTest.java:82)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
