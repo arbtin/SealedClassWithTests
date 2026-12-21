@@ -1,17 +1,28 @@
 package com.arbtin.example.sealedclasswithtests.vehicle;
 
+import jakarta.annotation.Nonnull;
 import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import org.antlr.v4.runtime.misc.NotNull;
+import org.springframework.boot.context.properties.bind.DefaultValue;
 
+import java.lang.annotation.Native;
 import java.time.Instant;
 
 @Entity
 public class Vehicle {
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+    @Nonnull
     private String model;
+    @Nonnull
     private String make;
+    @Nonnull
     private Integer year;
+    @Nonnull
     private Instant manufactureDate;
     private Boolean hasOperator;
 

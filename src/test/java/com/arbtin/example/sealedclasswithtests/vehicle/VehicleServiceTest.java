@@ -64,7 +64,7 @@ class VehicleServiceTest {
 
         // Assert
         verify(vehicleRepository, only()).findById(1L);
-        assertThat(result).isEqualTo(escort);
+        assertThat(result).isEqualTo(Result.ok(escort));
     }
 
     @Test
@@ -79,7 +79,7 @@ class VehicleServiceTest {
         Result<List<Vehicle>> results = mockVehicleService.getAllVehicles();
 
         verify(vehicleRepository, only()).findAll();
-        assertThat(results).isEqualTo(vehicles);
+        assertThat(results).isEqualTo(Result.ok(vehicles));
     }
 
 /*

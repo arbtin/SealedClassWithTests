@@ -29,17 +29,17 @@ public class VehicleService {
         }
     }
 
-    public Result<Vehicle> getVehicleById(Long id) {
-        return vehicleRepository.findById(id)
-                .<Result<Vehicle>>map(Result::ok)
-                .orElseGet(() -> Result.fail(new Error.NotFound("Vehicle " + id + " not found")));
-    }
-
     public Result<List<Vehicle>> getAllVehicles() {
         return Optional.of(vehicleRepository.findAll())
                 .filter(list -> !list.isEmpty())
                 .map(Result::ok)
                 .orElseGet(() -> Result.fail(new Error.NotFound("No Vehicles found.")));
+    }
+
+    public Result<Vehicle> getVehicleById(Long id) {
+        return vehicleRepository.findById(id)
+                .<Result<Vehicle>>map(Result::ok)
+                .orElseGet(() -> Result.fail(new Error.NotFound("Vehicle " + id + " not found")));
     }
 
     // OLD way

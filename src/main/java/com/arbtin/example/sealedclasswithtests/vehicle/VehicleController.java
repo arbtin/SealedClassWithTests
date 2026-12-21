@@ -1,15 +1,10 @@
 package com.arbtin.example.sealedclasswithtests.vehicle;
 
-import com.arbtin.example.sealedclasswithtests.response.Result;
 import com.arbtin.example.sealedclasswithtests.response.ResultResponses;
-import lombok.AllArgsConstructor;
-import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-
-import java.util.List;
+import jakarta.validation.Valid;
 
 @RestController
 @RequestMapping("/api/v1/vehicles")
@@ -24,18 +19,18 @@ public class VehicleController {
     // SEALED way
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public ResponseEntity<?> createNewVehicle(@RequestBody Vehicle vehicle){
+    public ResponseEntity<?> createNewVehicle(@Valid @RequestBody Vehicle vehicle) {
         return ResultResponses.toResponse(vehicleService.createNewVehicle(vehicle));
-    }
-
-    @GetMapping("/{id}")
-    public ResponseEntity<?> getVehicleById(@PathVariable Long id) {
-            return ResultResponses.toResponse(vehicleService.getVehicleById(id));
     }
 
     @GetMapping()
     public ResponseEntity<?> getAllVehicles() {
         return ResultResponses.toResponse(vehicleService.getAllVehicles());
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getVehicleById(@PathVariable Long id) {
+        return ResultResponses.toResponse(vehicleService.getVehicleById(id));
     }
 
     // OLD Way
