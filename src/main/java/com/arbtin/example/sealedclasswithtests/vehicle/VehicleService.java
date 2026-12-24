@@ -44,18 +44,6 @@ public class VehicleService {
 
     // OLD way
 
-//    public Vehicle createNewVehicle(Vehicle vehicle) {
-//        return vehicleRepository.save(vehicle);
-//    }
-
-//    public List<Vehicle> getAllVehicles() {
-//        return vehicleRepository.findAll();
-//    }
-
-//    public Vehicle getVehicleById(Long id) {
-//        return vehicleRepository.findById(id).orElseThrow();
-//    }
-
     public List<Vehicle> saveAllVehicles(List<Vehicle> vehicles) {
         return vehicleRepository.saveAll(vehicles);
     }
